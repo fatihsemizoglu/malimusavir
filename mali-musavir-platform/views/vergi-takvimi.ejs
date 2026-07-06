@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <header class="bg-blue-900 text-white shadow-lg">
+        <div class="container mx-auto px-4 py-4">
+            <nav class="flex justify-between items-center">
+                <a href="/" class="flex items-center space-x-2">
+                    <i class="fas fa-calculator text-2xl"></i>
+                    <span class="text-xl font-bold">Mali Müşavir Platformu</span>
+                </a>
+                <ul class="hidden md:flex space-x-6">
+                    <li><a href="/" class="hover:text-blue-300 transition">Ana Sayfa</a></li>
+                    <li><a href="/mevzuat" class="hover:text-blue-300 transition">Mevzuat</a></li>
+                    <li><a href="/vergi-takvimi" class="text-blue-300 font-semibold">Vergi Takvimi</a></li>
+                    <li><a href="/araclar" class="hover:text-blue-300 transition">Araçlar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <h1 class="text-3xl font-bold text-gray-800 mb-6">Vergi Takvimi</h1>
+        
+        <div class="mb-6">
+            <label class="block text-sm font-medium text-gray-700 mb-2">Ay Filtrele:</label>
+            <select id="ayFilter" class="border rounded-lg px-4 py-2" onchange="window.location.href='/vergi-takvimi?ay='+this.value">
+                <option value="">Tüm Aylar</option>
+                <% aylar.forEach(a => { %>
+                    <option value="<%= a %>" <%= selectedAy === a ? 'selected' : '' %>><%= a %></option>
+                <% }) %>
+            </select>
+        </div>
+
+        <div class="overflow-x-auto">
+            <table class="w-full bg-white rounded-lg shadow-md">
+                <thead class="bg-blue-800 text-white">
+                    <tr>
+                        <th class="px-6 py-3 text-left">Ay</th>
+                        <th class="px-6 py-3 text-left">Açıklama</th>
+                        <th class="px-6 py-3 text-left">Son Tarih</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <% takvim.forEach(item => { %>
+                        <tr class="border-b hover:bg-gray-50">
+                            <td class="px-6 py-4"><%= item.ay %> <%= item.yil %></td>
+                            <td class="px-6 py-4"><%= item.aciklama %></td>
+                            <td class="px-6 py-4 font-semibold text-red-600"><%= item.sonTarih %></td>
+                        </tr>
+                    <% }) %>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8 mt-16">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; <%= currentYear %> Mali Müşavir Platformu.</p>
+        </div>
+    </footer>
+</body>
+</html>

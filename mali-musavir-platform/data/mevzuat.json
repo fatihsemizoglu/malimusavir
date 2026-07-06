@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "baslik": "2024 Yılı Gelir Vergisi Tarifesi",
+    "tarih": "2024-01-01",
+    "kategori": "Gelir Vergisi",
+    "ozet": "2024 yılı gelir vergisi dilimleri ve oranları belirlendi."
+  },
+  {
+    "id": 2,
+    "baslik": "KDV Oranları Güncellemesi",
+    "tarih": "2024-01-15",
+    "kategori": "KDV",
+    "ozet": "Bazı mal ve hizmetlerde KDV oranları değiştirildi."
+  },
+  {
+    "id": 3,
+    "baslik": "Muhtasar Beyanname Düzenlemesi",
+    "tarih": "2024-02-01",
+    "kategori": "Muhtasar",
+    "ozet": "Muhtasar beyanname verme süreleri uzatıldı."
+  },
+  {
+    "id": 4,
+    "baslik": "Geçici Vergi Ödeme Tarihleri",
+    "tarih": "2024-02-15",
+    "kategori": "Geçici Vergi",
+    "ozet": "2024 yılı geçici vergi ödeme tarihleri açıklandı."
+  },
+  {
+    "id": 5,
+    "baslik": "SGK Prim Oranları Güncellemesi",
+    "tarih": "2024-03-01",
+    "kategori": "SGK",
+    "ozet": "2024 yılı SGK prim oranları ve tavan tutarları belirlendi."
+  }
+]
