@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "ay": "Ocak",
+    "yil": 2024,
+    "aciklama": "Geçici Vergi 4. Dönem Beyanı",
+    "sonTarih": "2024-01-31"
+  },
+  {
+    "id": 2,
+    "ay": "Şubat",
+    "yil": 2024,
+    "aciklama": "KDV Beyannamesi (Aralık Dönemi)",
+    "sonTarih": "2024-02-26"
+  },
+  {
+    "id": 3,
+    "ay": "Mart",
+    "yil": 2024,
+    "aciklama": "Muhtasar Beyanname (Şubat Dönemi)",
+    "sonTarih": "2024-03-26"
+  },
+  {
+    "id": 4,
+    "ay": "Nisan",
+    "yil": 2024,
+    "aciklama": "Gelir Vergisi Beyannamesi",
+    "sonTarih": "2024-04-30"
+  },
+  {
+    "id": 5,
+    "ay": "Mayıs",
+    "yil": 2024,
+    "aciklama": "Kurumlar Vergisi Beyannamesi",
+    "sonTarih": "2024-05-31"
+  },
+  {
+    "id": 6,
+    "ay": "Temmuz",
+    "yil": 2024,
+    "aciklama": "Geçici Vergi 2. Dönem Beyanı",
+    "sonTarih": "2024-07-31"
+  }
+]
